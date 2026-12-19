@@ -1,68 +1,68 @@
 {
-  "updated": "2026-12-18T01:59:04.080183+00:00",
-  "updatedKST": "2026-12-18 10:59:04",
+  "updated": "2026-12-19T01:56:37.237781+00:00",
+  "updatedKST": "2026-12-19 10:56:37",
   "stocks": [
     {
       "code": "005930",
       "name": "삼성전자",
-      "price": 178800,
-      "change": 200,
+      "price": 177800,
+      "change": 1200,
       "changePercent": 5.0,
-      "volume": 5649382,
+      "volume": 17544681,
       "direction": "up"
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "price": 1231000,
-      "change": 7000,
-      "changePercent": 2.0,
-      "volume": 1385228,
-      "direction": "up"
+      "price": 1224000,
+      "change": 0,
+      "changePercent": 3.0,
+      "volume": 3065934,
+      "direction": "flat"
     },
     {
       "code": "373220",
       "name": "LG에너지솔루션",
-      "price": 353500,
-      "change": 5000,
+      "price": 351500,
+      "change": 7000,
       "changePercent": 5.0,
-      "volume": 74193,
+      "volume": 280098,
       "direction": "up"
     },
     {
       "code": "207940",
       "name": "삼성바이오로직스",
-      "price": 1363000,
-      "change": 42000,
+      "price": 1381000,
+      "change": 24000,
       "changePercent": 5.0,
-      "volume": 20100,
+      "volume": 93303,
       "direction": "up"
     },
     {
       "code": "005490",
       "name": "POSCO홀딩스",
-      "price": 274000,
-      "change": 4000,
+      "price": 275000,
+      "change": 5000,
       "changePercent": 2.0,
-      "volume": 51323,
+      "volume": 231643,
       "direction": "up"
     },
     {
       "code": "035420",
       "name": "NAVER",
-      "price": 150000,
-      "change": 800,
+      "price": 150700,
+      "change": 1500,
       "changePercent": 2.0,
-      "volume": 180013,
+      "volume": 1280422,
       "direction": "up"
     },
     {
       "code": "051910",
       "name": "LG화학",
-      "price": 266500,
-      "change": 1000,
+      "price": 269000,
+      "change": 3500,
       "changePercent": 2.0,
-      "volume": 41546,
+      "volume": 193681,
       "direction": "up"
     },
     {
@@ -71,88 +71,88 @@
       "price": 470500,
       "change": 4000,
       "changePercent": 5.0,
-      "volume": 105927,
+      "volume": 342777,
       "direction": "up"
     },
     {
       "code": "035720",
       "name": "카카오",
-      "price": 29300,
-      "change": 350,
+      "price": 29450,
+      "change": 500,
       "changePercent": 2.0,
-      "volume": 667957,
+      "volume": 1942802,
       "direction": "up"
     },
     {
       "code": "028260",
       "name": "삼성물산",
-      "price": 296000,
-      "change": 3000,
+      "price": 296500,
+      "change": 3500,
       "changePercent": 2.0,
-      "volume": 49491,
+      "volume": 296135,
       "direction": "up"
     },
     {
       "code": "012330",
       "name": "현대모비스",
-      "price": 418000,
-      "change": 28000,
+      "price": 415000,
+      "change": 25000,
       "changePercent": 2.0,
-      "volume": 420792,
+      "volume": 776404,
       "direction": "up"
     },
     {
       "code": "066570",
       "name": "LG전자",
-      "price": 162500,
-      "change": 1000,
+      "price": 162000,
+      "change": 500,
       "changePercent": 2.0,
-      "volume": 348059,
+      "volume": 808334,
       "direction": "up"
     },
     {
       "code": "003550",
       "name": "LG",
-      "price": 102500,
-      "change": 400,
-      "changePercent": 2.0,
-      "volume": 74340,
-      "direction": "up"
+      "price": 102100,
+      "change": 0,
+      "changePercent": 3.0,
+      "volume": 335990,
+      "direction": "flat"
     },
     {
       "code": "017670",
       "name": "SK텔레콤",
-      "price": 71500,
-      "change": 400,
-      "changePercent": 5.0,
-      "volume": 250050,
+      "price": 72100,
+      "change": 200,
+      "changePercent": 2.0,
+      "volume": 1804783,
       "direction": "up"
     },
     {
       "code": "096770",
       "name": "SK이노베이션",
-      "price": 92700,
-      "change": 1100,
+      "price": 92600,
+      "change": 1000,
       "changePercent": 2.0,
-      "volume": 86697,
+      "volume": 444791,
       "direction": "up"
     },
     {
       "code": "000270",
       "name": "기아",
-      "price": 97200,
-      "change": 2000,
+      "price": 96600,
+      "change": 1400,
       "changePercent": 2.0,
-      "volume": 183823,
+      "volume": 971329,
       "direction": "up"
     },
     {
       "code": "005380",
       "name": "현대차",
-      "price": 275500,
-      "change": 10500,
+      "price": 274500,
+      "change": 9500,
       "changePercent": 2.0,
-      "volume": 253179,
+      "volume": 643145,
       "direction": "up"
     },
     {
@@ -161,7 +161,7 @@
       "price": 138200,
       "change": 900,
       "changePercent": 2.0,
-      "volume": 277878,
+      "volume": 1057729,
       "direction": "up"
     },
     {
@@ -170,16 +170,16 @@
       "price": 83100,
       "change": 1100,
       "changePercent": 2.0,
-      "volume": 173823,
+      "volume": 947350,
       "direction": "up"
     },
     {
       "code": "086790",
       "name": "하나금융지주",
-      "price": 109800,
-      "change": 2900,
+      "price": 108900,
+      "change": 2000,
       "changePercent": 2.0,
-      "volume": 397000,
+      "volume": 1746474,
       "direction": "up"
     }
   ]
